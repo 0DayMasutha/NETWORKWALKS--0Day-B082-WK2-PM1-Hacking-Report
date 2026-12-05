@@ -100,7 +100,11 @@ Through this practical exercise, I gained experience in:
 - Identifying potential information disclosure risks.
 - Documenting security findings.
 - Developing recommendations to improve security.
+## 📷 Evidences & Terminal Execution Outputs
 
+### Pictures
+![Evidence](patient2.png)
+![Evidence](patientportal.png)
 ## Disclaimer
 
 This project was completed for educational purposes as part of NetworkWalks cybersecurity training.

@@ -103,7 +103,7 @@ Through this practical exercise, I gained experience in:
 ## 📷 Evidences & Terminal Execution Outputs
 
 ### Pictures
-![Evidence](patient2.png)
+![Evidence](patient2.jpg)
 ![Evidence](patientportal.png)
 ## Disclaimer
 

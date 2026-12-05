@@ -87,26 +87,6 @@ Only report a vulnerability as confirmed when supported by screenshots, testing 
 
 ## Repository Structure
 
-```text
-mediroza-web-penetration-testing/
-│
-├── README.md
-│
-├── report/
-│   └── Mediroza_Penetration_Test_Report.pdf
-│
-├── evidence/
-│   ├── reconnaissance.png
-│   ├── website-enumeration.png
-│   ├── login-testing.png
-│   ├── pdf-analysis.png
-│   ├── metadata-analysis.png
-│   └── database-backup.png
-│
-└── findings/
-    └── security-findings.md
-```
-
 Replace the example filenames with your actual files. Do not include evidence files that you did not collect.
 
 ## Learning Outcomes
